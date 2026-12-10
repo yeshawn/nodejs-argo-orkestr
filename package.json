@@ -1,0 +1,15 @@
+{
+  "name": "node-service",
+  "version": "1.0.0",
+  "description": "A small node service",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "latest"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
